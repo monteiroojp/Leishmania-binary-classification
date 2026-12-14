@@ -1,0 +1,124 @@
+﻿id,sequence,sequenceLength,n_records_merged,ids_merged,names_merged,synthesisType,matched_species
+15,DSHAKRHHGYKRKFHEKHHSHRGY,24,1,15,Histatin 5,Ribosomal,Leishmania donovani MHOM/S.D./00/1S-2D (promastigote); Leishmania mexicana pifanoi MHOM/VE/60/Ltrod (amastigote)
+102,ALWKTLLKKVLKAAAKAALKAVLVGANA,28,1,102,Dermaseptin S4 [M4K][N20K],Synthetic,Leishmania major (promastigote)
+107,ALWKTLLKKVLKAAAK,16,1,107,Dermaseptin S4 (1-16)[M4K],Synthetic,Leishmania major (promastigote)
+108,ALWKTLLKKVLKA,13,11,108;6482;6985;6986;6987;6988;6989;6990;6998;6999;7000,Dermaseptin S4 (1-13)AMD[M4K] || ACT- Dermaseptin S4 (1-13)[M4K] -AMD || C3- Dermaseptin S4 (1-13)[M4K] -AMD || C4- Dermaseptin S4 (1-13)[M4K] -AMD || C5- Dermaseptin S4 (1-13)[M4K] -AMD || C6- Dermaseptin S4 (1-13)[M4K] -AMD || C8- Dermaseptin S4 (1-13)[M4K] -AMD || C10- Dermaseptin S4 (1-13)[M4K] -AMD || C12- Dermaseptin S4 (1-13)[M4K] -AMD || C14- Dermaseptin S4 (1-13)[M4K] -AMD || C16- Dermaseptin S4 (1-13)[M4K] -AMD,Synthetic,Leishmania major (promastigote)
+447,KWKLFKKIGAVLKVL,15,6,447;451;453;454;455;456,"Cecropin (1-7)+Melittin (2-9), CAMEL || Cecropin(1-7)+Melittin(2-9)",Synthetic,Leishmania donovani MHOM/S.D./00/1S-2D (promastigote); Leishmania mexicana pifanoi MHOM/VE/60/Ltrod (amastigote); Leishmania sp. (amastigote); Leishmania sp. (promastigote)
+488,KRLFKKLLFSLRKY,14,1,488,dhvar4,Synthetic,Leishmania donovani MHOM/S.D./00/1S-2D (promastigote); Leishmania mexicana pifanoi MHOM/VE/60/Ltrod (amastigote)
+491,ILPWKWPWWPWRR,13,1,491,"Cathelicidin-4, Indolicidin",Ribosomal,Leishmania donovani
+506,FLPLIGRVLSGIL,13,1,506,Temporin-A,Ribosomal,Leishmania donovani MHOM/S.D./00/1S-2D (amastigote); Leishmania donovani MHOM/S.D./00/1S-2D (promastigote)
+571,KWKLFKKIEKVGQNIRDGIIKAGPAVAVVGQATQIAK,37,1,571,"Cecropin-A, Cecropin-C",Ribosomal,Leishmania donovani
+606,ALWMTLLKKVLKAAAKAALNAVLVGANA,28,1,606,Dermaseptin S4,Ribosomal,Leishmania major (promastigote)
+615,TLLKKVLKAAAK,12,1,615,Dermaseptin S4 (5-16),Synthetic,Leishmania major (promastigote)
+617,KVLKAAAKAALNAVLVGANA,20,1,617,Dermaseptin S4 (9-28),Synthetic,Leishmania major (promastigote)
+620,ALWKTLLKKV,10,1,620,Dermaseptin S4 (1-10)AMD[M4K],Synthetic,Leishmania major (promastigote)
+723,FLPLIGKVLSGIL,13,1,723,"Temporin-F, Temporin-1Tf",Ribosomal,Leishmania mexicana MNYC/BZ/62/M379 (amastigote); Leishmania mexicana MNYC/BZ/62/M379 (promastigote)
+806,GIGAVLKVLTTGLPALISWIKRKRQQ,26,1,806,Melittin,Ribosomal,Leishmania donovani R9
+816,YPPKPESPGEDASPEEMNKYLTALRHYINLVTRQRY,36,1,816,"Skin peptide tyrosine-tyrosine, SPYY, Skin-PYY",Ribosomal,Leishmania major (promastigote)
+847,LLPIVGNLLKSLL,13,1,847,"Temporin-B, Temporin-1Tb",Ribosomal,Leishmania donovani MHOM/S.D./00/1S-2D (amastigote); Leishmania donovani MHOM/S.D./00/1S-2D (promastigote)
+904,WKLFKKILKVL,11,1,904,"Cecropin A (2-8) + Melittin (6-9), CM5, CM11",Synthetic,Leishmania donovani 3-Luc; Leishmania major MRHO/IR/75/ER (amastigote); Leishmania major MRHO/IR/75/ER (promastigote)
+991,ALWKTMLKKLGTMALHAGKAALGAAADTISQGTQ,34,1,991,"Dermaseptin-1, DS I, Dermaseptin-S1, DS1",Ribosomal,Leishmania amazonensis LV78; Leishmania donovani HU3; Leishmania major; Leishmania major (promastigote); Leishmania major MHOM/IL/67/JERICHO-II; Leishmania panamensis; Leishmania panamensis (promastigote)
+1026,FVQWFSKFLGRIL,13,1,1026,"Temporin-1Tl, Temporin-L",Ribosomal,Leishmania mexicana MNYC/BZ/62/M379 (amastigote); Leishmania mexicana MNYC/BZ/62/M379 (promastigote)
+1195,GLWSKIKEVGKEAAKAAAKAAGKAALGAVSEAV,33,1,1195,"Adenoregulin, Dermaseptin BII, Dermaseptin B2",Ribosomal,Leishmania major; Leishmania mexicana
+1545,FLSLIPHAINAVSAIAKHF,19,1,1545,"Phylloseptin-7, PS-7",Ribosomal,Leishmania infantum MHOM/BR/72/LD
+1546,GLWSTIKNVGKEAAIAAGKAALGAL,25,1,1546,"Dermaseptin-1, DPh-1, DShypo 01, Dermaseptin-H4, DMS4",Ribosomal,Leishmania amazonensis; Leishmania infantum MHOM/BR/72/LD
+1799,ATCDLLSAFGVGHAACAAHCIGHGYRGGYCNSKAVCTCRR,40,1,1799,"Defensin, Phlebotomus defensin",Ribosomal,Leishmania major MHOM/YE/84
+2002,VFQFLGKIIHHVGNFVHGFSHVF,23,1,2002,Clavanin A,Ribosomal,Leishmania braziliensis
+2122,INLLKIAKGIIKSL,14,1,2122,Eumenine mastoparan-AF,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+2126,LNLKGLIKKVASLLN,15,1,2126,Eumenitin-R,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+2127,LNLKGLFKKVASLLT,15,1,2127,Eumenitin-F,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+2128,FDIMGLIKKVAGAL,14,1,2128,Eumenine mastoparan-ER,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+2129,FDVMGIIKKIASAL,14,1,2129,Eumenine mastoparan-EF,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+2204,FLSGIVGMLGKLF,13,1,2204,"Temporin-SHa, Temporin-1Sa",Ribosomal,Leishmania infantum (amastigote); Leishmania infantum (promastigote)
+2205,FLPIVTNLLSGLL,13,1,2205,Temporin-1Sb,Ribosomal,Leishmania infantum (amastigote); Leishmania infantum (promastigote)
+2206,FLSHIAGFLSNLF,13,1,2206,Temporin-1Sc,Ribosomal,Leishmania infantum (amastigote); Leishmania infantum (promastigote)
+2229,KWCFRVCYRGICYRRCR,17,2,2229;2261,Tachyplesin-1,Ribosomal,Leishmania braziliensis; Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2256,VFIDILDKMENAIHKAAQAGIG,22,1,2256,Andropin,Synthetic,Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2257,KWKLFKKIEKVGQNIRDGIIKAGPAVAWVGQATQIAK,37,1,2257,Cecropin A [V28W],Synthetic,Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2258,KWKVFKKIEKNGRNIRNGIVKAGPAIAVLGEAKAL,35,1,2258,Cecropin B [M11N],Synthetic,Leishmania major (promastigote); Leishmania panamensis (promastigote)
+2259,SWLSKTAKKLENSAKKRISEGIAIAQGPR,29,1,2259,"Cecropin P1 [del I26,G29]",Synthetic,Leishmania major; Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2260,GIGAVLTTGLPALISWIKRKRQQ,23,1,2260,"Melittin [7K,8V,9L Del]",Synthetic,Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2262,PRRRRSSSRP,10,1,2262,Pr-1,Synthetic,Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2263,VRRRRRPR,8,1,2263,Pr-2,Synthetic,Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2264,VSRRRRRRGGRRRR,14,1,2264,"Protamine (19-32), Pr-3",Synthetic,Leishmania major (promastigote); Leishmania panamensis; Leishmania panamensis (promastigote)
+2498,PRLKVYLPRYKVYSTAAGRYQLLSRYWDAYR,31,1,2498,"Phage D3 ORF31 (53–83), X1",Synthetic,Leishmania donovani
+2499,PRLKVYLPRYKVYSTAAGRYQLLSRYW,27,2,2499;2502,"Phage D3 ORF31 (53–79), X2 || Phage D3 ORF31 (53–79)a, X2a",Synthetic,Leishmania donovani
+2500,KVYLPRYKVYSTAAGRYQLL,20,2,2500;2503,"Phage D3 ORF31 (56–75), X3 || Phage D3 ORF31 (56–75)a, X3a",Synthetic,Leishmania donovani
+2501,AAGRYQLLSRYWDAYR,16,1,2501,"Phage D3 ORF31 (68–83), X4",Synthetic,Leishmania donovani
+2539,CGGWHRLRC,9,1,2539,Defensin MGD1 (25-33) peptide B,Synthetic,Leishmania major
+2542,CGGWKRKRC,9,1,2542,Defensin MGD1(25-33) peptide D,Synthetic,Leishmania major
+2549,CGGYCGGWHRLRCTSYRCG,19,1,2549,Defensin MGD1 (21-39) peptide Q,Synthetic,Leishmania major
+2550,CGGYCGGWKRKRCTSYRCG,19,1,2550,Defensin MGD1(21-39) peptide P,Synthetic,Leishmania major
+2574,KWKLFKKIGIGAVLKVLTTGLPALIS,26,2,2574;2576,Cecropin A (1-8) + Melittin (1-18),Synthetic,Leishmania donovani
+2578,KWKLLKKIGAVLKVL,15,1,2578,"CM1, Cecropin A (1-7) + Melittin (2-9) [F5L]",Synthetic,Leishmania donovani 3-Luc
+2579,KWKLFKKVLKVL,12,1,2579,Cecropin A (1-7) + Melittin (5-9),Synthetic,Leishmania donovani 3-Luc
+2580,KWKLFKKILKVL,12,1,2580,Cecropin A (1-7) + Melittin (5-9) [V8I],Synthetic,Leishmania donovani 3-Luc
+2581,WKKLFKKLKIL,11,1,2581,Cecropin A (1-7) + Melittin (5-9),Synthetic,Leishmania donovani 3-Luc
+2582,KWKLLLLLLKWK,12,1,2582,Cecropin A (1-7) + Melittin (5-9),Synthetic,Leishmania donovani 3-Luc
+2583,KLKLLLLLKLK,11,1,2583,"CM7, KLK-L5",Synthetic,Leishmania donovani 3-Luc
+2594,GCASRCKAKCAGRRCKGWASASFRGRCYCKCFRC,34,1,2594,Mytilin-A,Ribosomal,Leishmania braziliensis
+3176,SLLSLIRKLIT,11,2,3176;3177,Decoralin || Decoralin-NH2,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+3232,FFFLSRIF,8,1,3232,Temporin-SHf,Ribosomal,Leishmania infantum (amastigote); Leishmania infantum (promastigote)
+3859,GRDYRTCLTIVQKLKKMVDKPTQRSVSNAATRVCRTGRSRWRDVCRNFMRRYQSRVTQGLVAGETAQQICEDLR,74,1,3859,Granulysin,Ribosomal,Leishmania major
+3889,FLSLIPHIVSGVASIAKHF,19,1,3889,"Phylloseptin-1, PSN-1, PLS-S1",Ribosomal,Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH
+3899,LLGMIPVAISAISALSKL,18,1,3899,"Phyllin-PH, Medusin-H1, Medusin-S1",Ribosomal,Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH
+3901,ALYKKFKKKLLKSLKRLG,18,1,3901,Rp-1,Synthetic,Leishmania amazonensis MPRO/BR/72/M 1841-LV-79
+4107,KIKIPWGKVKDFLVGGMKAV,20,1,4107,"M-myrmicitoxin(01)-Tb1a, Bicarinalin, P16",Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+4120,KTCENLADTYKGPCFTTGSCDDHCKNKEHLRSGRCRDDFRCWCTKNC,47,1,4120,"PvD1, Defensin D1",Ribosomal,Leishmania amazonensis
+4321,YKQCHKKGGHCFPKEKICLPPSSDFGKMDCRWRWKCCKKGSG,42,1,4321,Crotamine,Ribosomal,Leishmania amazonensis MHOM/BR/73/M2269
+5385,KRFKKFFKKLKNSVKKRVKKFFRKPRVIGVTFPF,34,1,5385,"Cathelicidin-like peptide, Batroxicidin",Ribosomal,Leishmania amazonensis MHOM/BR/73/M2269
+5480,KGIVGMLGKLF,11,1,5480,Temporin-1Sa (3-13)[S3K],Synthetic,Leishmania infantum (promastigote)
+7001,GALWKTLLKKVLKA,14,1,7001,NC2- Dermaseptin S4 (1-13)[M4K] -AMD,Synthetic,Leishmania major (promastigote)
+7038,GGLRSLGRKILRAWKKYGPIIVPIIRIG,28,1,7038,BMAP28,Ribosomal,Leishmania major MHOM/IL/80/Friedlin
+8203,FLKGIVGMLGKLF,13,1,8203,Temporin-1Sa [S3K],Synthetic,Leishmania infantum (promastigote)
+8288,GVFDIIKDAGKQLVAHAMGKIAEKV,25,1,8288,Ocellatin-PT1,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8289,GVFDIIKDAGKQLVAHATGKIAEKV,25,1,8289,Ocellatin-PT2,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8290,GVIDIIKGAGKDLIAHAIGKLAEKV,25,1,8290,Ocellatin-PT3,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8291,GVFDIIKGAGKQLIAHAMGKIAEKV,25,1,8291,Ocellatin-PT4,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8292,GVFDIIKDAGRQLVAHAMGKIAEKV,25,1,8292,Ocellatin-PT5,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8293,GVFDIIKGAGKQLIAHAMEKIAEKVGLNKDGN,32,1,8293,Ocellatin-PT6,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8294,GVFDIIKGAGKQLIAHAMGKIAEKVGLNKDGN,32,1,8294,Ocellatin-PT7,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+8295,GVFDIIKGAGKQLIARAMGKIAEKVGLNKDGN,32,1,8295,Ocellatin-PT8,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+9017,VVMKLGKAFVPIGKWKKDGI,20,1,9017,Scrambled Bicarinalin,Synthetic,Leishmania infantum MHOM/MA/67/ITMAP-263
+9109,FLKGIKGMLGKLF,13,1,9109,"Temporin-1Sa [S3K,V6K]",Synthetic,Leishmania infantum (promastigote)
+9110,FLKGIVGKLGKLF,13,1,9110,"Temporin-1Sa [S3K,M8K]",Synthetic,Leishmania infantum (promastigote)
+9111,FLKGIVGMLGKLL,13,1,9111,"Temporin-1Sa [S3K,F13L]",Synthetic,Leishmania infantum (promastigote)
+9112,FLKGIKGMLGKLL,13,1,9112,"Temporin-1Sa [S3K,V6K,F13L]",Synthetic,Leishmania infantum (promastigote)
+9113,FLKGIVGMLGKLW,13,1,9113,"Temporin-1Sa [S3K,F13W]",Synthetic,Leishmania infantum (promastigote)
+9362,GFLDIVKGVGKVALGAVSKLF,21,1,9362,"Cruzioseptin-1, CZS-1",Ribosomal,Leishmania amazonensis IFLA/BR67/PH8 (amastigote); Leishmania amazonensis IFLA/BR67/PH8 (promastigote); Leishmania braziliensis MHOM/BR/75/M2903 (amastigote); Leishmania braziliensis MHOM/BR/75/M2903 (promastigote)
+9363,GFLDVIKHVGKAALGVVTHLINQ,23,1,9363,"Cruzioseptin-2, CZS-2",Ribosomal,Leishmania amazonensis IFLA/BR67/PH8 (amastigote); Leishmania amazonensis IFLA/BR67/PH8 (promastigote); Leishmania braziliensis MHOM/BR/75/M2903 (amastigote); Leishmania braziliensis MHOM/BR/75/M2903 (promastigote)
+9364,GFLDVVKHIGKAALGAVTHLINQ,23,1,9364,"Cruzioseptin-3, CZS-3",Ribosomal,Leishmania amazonensis IFLA/BR67/PH8 (amastigote); Leishmania amazonensis IFLA/BR67/PH8 (promastigote); Leishmania braziliensis MHOM/BR/75/M2903 (amastigote); Leishmania braziliensis MHOM/BR/75/M2903 (promastigote)
+9466,FLSLIPHIVSGVASLAKHF,19,1,9466,"Phylloseptin-S2, PLS-S2",Ribosomal,Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH
+9467,FLSLIPHIVSGVASLAIHF,19,1,9467,"Phylloseptin-S3, PLS-S3",Ribosomal,Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH
+9468,FLSMIPHIVSGVAALAKHL,19,1,9468,"Phylloseptin-S4, PLS-S4",Ribosomal,Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH
+9469,FLPAALAGIGGILGKLF,17,1,9469,Temporin-SHd,Ribosomal,Leishmania amazonensis MHOM/BR/73/M2269; Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH; Leishmania tropica MHOM/SU/74/SAF-K27
+9916,NGNLLGGLLRPVLGVVKGLTGGLGKK,26,1,9916,Thaulin-1,Ribosomal,Leishmania infantum MHOM/MA/67/ITMAP-263
+9917,GNGNLLGGLLRPVLGVVKGLTGGLGKK,27,1,9917,Gly-Thaulin-1,Synthetic,Leishmania infantum MHOM/MA/67/ITMAP-263
+10085,ALWKTMLKKLGTMALHAGKAALGAAADTI,29,1,10085,Dermaseptin-S1 (1-29),Synthetic,Leishmania major MHOM/IL/67/JERICHO-II
+10088,ALWKTMLKKLGTMALHAGK,19,1,10088,Dermaseptin-S1 (1-19),Synthetic,Leishmania major MHOM/IL/67/JERICHO-II
+10092,ALWKTMLKKLGTMA,14,1,10092,Dermaseptin-S1 (1-14),Synthetic,Leishmania major MHOM/IL/67/JERICHO-II
+10093,ALWKTMLKKLGTM,13,1,10093,Dermaseptin-S1 (1-13),Synthetic,Leishmania major MHOM/IL/67/JERICHO-II
+10094,ALWKTMLKKLGT,12,1,10094,Dermaseptin-S1 (1-12),Synthetic,Leishmania major MHOM/IL/67/JERICHO-II
+10095,ALWKTMLKKLGTMAL,15,1,10095,Dermaseptin-S1 (1-15),Synthetic,Leishmania major MHOM/IL/67/JERICHO-II
+10349,GFVALLKKLPLILKHLH,17,1,10349,"Xac-1, Xylopin",Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+10919,AMWKDVLKKIGTVALHAGKAALGAVADTISQ,31,1,10919,"Dermaseptin-B1, DRS-B1",Ribosomal,Leishmania major; Leishmania mexicana
+11227,GLWSTIKNVAAAAGKAALGAL,21,1,11227,"Dermaseptin-H10, DRS-H10",Ribosomal,Leishmania infantum (amastigote); Leishmania infantum (promastigote)
+12804,LKLMGIVKKVLGAL,14,1,12804,Mastoparan-EM1,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+12841,LKLLGIVKKVLGAI,14,1,12841,Eumenine mastoparan-EM2,Ribosomal,Leishmania major MHOM/SU/73/5ASKH
+12878,KLKNFAKGVAQSLLNKASCKLSGQC,25,2,12878;12881,Brevinin 2R,Ribosomal,Leishmania major MRHO/IR/75/ER (promastigote)
+12882,LPKPPKPVSKMRMATPLLMQALPM,24,2,12882;12884,HLA class II histocompatibility antigen gamma chain (97-120),Synthetic,Leishmania major MRHO/IR/75/ER (promastigote)
+14312,ASWKVFLKNIGKAAGKAVLNSVTDMVNQ,28,1,14312,Dermaseptin-SP2,Ribosomal,Leishmania mexicana M379
+16143,FLPALAGIAGLLGKIF,16,1,16143,Temporin-SHe,Ribosomal,Leishmania braziliensis MHOM/BR/75/M2904; Leishmania infantum MHOM/MA/67/ITMAP-263; Leishmania major MHOM/SU/73/5ASKH
+16629,KDEL,4,1,16629,,Synthetic,Leishmania tarentolae (amastigote); Leishmania tarentolae (promastigote)
+16656,KKYKAYFKFKCKK,13,1,16656,"svPLA2 homolog (105-121), p-Acl",Synthetic,Leishmania amazonensis IFLA/BR67/PH8 (amastigote); Leishmania amazonensis IFLA/BR67/PH8 (promastigote); Leishmania amazonensis MHOM/BR/73/M2269; Leishmania infantum MHOM/BR/72/LD
+16657,RRYRAYFRFRCRR,13,1,16657,"svPLA2 homolog (105-121)[K1,2,4,8,10,12,13] p-AclR7",Synthetic,Leishmania amazonensis IFLA/BR67/PH8 (amastigote); Leishmania amazonensis IFLA/BR67/PH8 (promastigote); Leishmania amazonensis MHOM/BR/73/M2269; Leishmania infantum MHOM/BR/72/LD
+17564,GFLDVLKGVGKAALGAVTHLINQGEQ,26,1,17564,"Cruzioseptin-16, CZS-16",Ribosomal,Leishmania mexicana M379
+18371,FLSLIPTAINAVSALAKHF,19,1,18371,"Phylloseptin-Az3, Phylloseptin 8",Ribosomal,Leishmania infantum MHOM/BR/72/LD
+18372,GLWSTIKQKGKEAAIAAAKAAGKAVLNAASEAL,33,1,18372,Dermaseptin-H6,Ribosomal,Leishmania infantum MHOM/BR/72/LD
+18746,KRFKKFFKKLKNSVKKRVKFFFRKPRVIGVTFP,33,1,18746,Batroxicidin (1-33)[K20F],Synthetic,Leishmania amazonensis MHOM/BR/73/M2269
+18747,KRFKKFFKKLKNSVKKRVKFFFRKPRVIGVTFPF,34,1,18747,Batroxicidin [K20F],Synthetic,Leishmania amazonensis MHOM/BR/73/M2269
+18751,NLRTYKKRYMFY,12,1,18751,"Basic phospholipase A2 Ceg-N6 (99-110), pCergo",Synthetic,Leishmania amazonensis MHOM/BR/73/M2269; Leishmania braziliensis MHOM/BR/75/M2903 (promastigote)
+18752,YNKKYMKHLKPCKKA,15,1,18752,"Basic phospholipase A2 BmTX-I (103-117), pBmTxJ",Synthetic,Leishmania amazonensis MHOM/BR/73/M2269; Leishmania braziliensis MHOM/BR/75/M2903 (promastigote)
+18753,YNKKYRYHLKSCKKADK,17,1,18753,"Basic phospholipase A2 BmjeTX-I (103-119), pBmje",Synthetic,Leishmania amazonensis MHOM/BR/73/M2269; Leishmania braziliensis MHOM/BR/75/M2903 (promastigote)
+19291,GFLDTLKNIGKTVGRIALNVLT,22,1,19291,Pictuseptin-1,Ribosomal,Leishmania mexicana M379
+22571,GFLDVIKHVGKAALSVVSHLINE,23,1,22571,"Cruzioseptin-4, CZS-4",Ribosomal,Leishmania mexicana M379

@@ -1,0 +1,20 @@
+# Local Antigravity binary/IDE directory inside workspace
+Antigravity-x64/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Large model caches if downloaded later
+*.pt
+*.bin
