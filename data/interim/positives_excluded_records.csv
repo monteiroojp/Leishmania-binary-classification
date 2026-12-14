@@ -1,0 +1,50 @@
+source,source_row,original_id,original_name,raw_sequence,specie,notes,stage,ic50,url_source,year,exclusion_reason
+albert,71,albert_row_71,Bacteria,"[(2S)-1-[[(2S)-1-[[(E,2S)-5-[(2S)-3-methoxy-2-methyl-5-oxo-2H-pyrrol-1-yl]-5-oxopent-3-en-2-yl]amino]-4-methyl-1-oxopentan-2-yl]amino]-4-methyl-1-oxopentan-2-yl]-(2S,3S)-2-(dimethylamino)-3-methylpentanoate",L. donovani,,,9.3,https://pubs.acs.org/doi/full/10.1021/np8003529,2009.0,grupo_b_non_peptide_iupac_molecule
+albert,72,albert_row_72,Marine,,L. donovani,,Promastigote,6.13,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,73,albert_row_73,Marine,,L. pifanoi,,Promastigote,8.31,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,74,albert_row_74,Marine,,L. pifanoi,,Amastigote,29.53,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,75,albert_row_75,Engineered,,L. donovani,,Promastigote,3.02,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,76,albert_row_76,Engineered,,L. pifanoi,,Promastigote,7.82,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,77,albert_row_77,Engineered,,L. pifanoi,,Amastigote,11.04,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,78,albert_row_78,Engineered,,L. donovani,,Promastigote,3.04,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,79,albert_row_79,Engineered,,L. pifanoi,,Promastigote,5.82,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,80,albert_row_80,Engineered,,L. pifanoi,,Amastigote,5.01,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,81,albert_row_81,Engineered,,L. donovani,,Promastigote,3.12,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,82,albert_row_82,Engineered,,L. pifanoi,,Promastigote,7.9,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,83,albert_row_83,Engineered,,L. pifanoi,,Amastigote,5.56,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,84,albert_row_84,Engineered,,L. donovani,,Promastigote,2.53,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,85,albert_row_85,Engineered,,L. pifanoi,,Promastigote,12.2,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,86,albert_row_86,Engineered,,L. pifanoi,,Amastigote,8.59,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,87,albert_row_87,Engineered,,L. donovani,,Promastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,88,albert_row_88,Engineered,,L. pifanoi,,Promastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,89,albert_row_89,Engineered,,L. pifanoi,,Amastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,90,albert_row_90,Engineered,,L. donovani,,Promastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,91,albert_row_91,Engineered,,L. pifanoi,,Promastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,92,albert_row_92,Engineered,,L. pifanoi,,Amastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,93,albert_row_93,Engineered,,L. donovani,,Promastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,94,albert_row_94,Engineered,,L. pifanoi,,Promastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,95,albert_row_95,Engineered,,L. pifanoi,,Amastigote,50.0,https://pubs.acs.org/doi/abs/10.1021/mp8001039,2009.0,missing_sequence
+albert,164,albert_row_164,Engineered,A-AnthrylAla-YKKFKKKLLKSLKRLG,L. braziliensis,,Promastigote,10.0,https://pubmed.ncbi.nlm.nih.gov/22123683/,2012.0,grupo_b_non_canonical_amino_acid
+albert,165,albert_row_165,Engineered,A-AnthrylAla-YKKFKKKLLKSLKRLG,L. major,,Promastigote,100.0,https://pubmed.ncbi.nlm.nih.gov/22123683/,2012.0,grupo_b_non_canonical_amino_acid
+albert,166,albert_row_166,Engineered,A-AnthrylAla-YKKFKKKLLKSLKRLG,L. infantum,,Promastigote,50.0,https://pubmed.ncbi.nlm.nih.gov/22123683/,2012.0,grupo_b_non_canonical_amino_acid
+albert,196,albert_row_196,Engineered,,L. infantum ,,Promastigote,,https://jvat.biomedcentral.com/articles/10.1186/1678-9199-20-50,2014.0,missing_sequence
+albert,197,albert_row_197,Marine,Cyclic,L. donovani,,,,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,grupo_b_cyclic_without_sequence
+albert,198,albert_row_198,Marine,,L. donovani,,Amastigote,,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,199,albert_row_199,Marine,,L. donovani,,Amastigote,5.1,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,200,albert_row_200,Marine,,L. donovani,,Amastigote,5.9,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,201,albert_row_201,Marine,,L. donovani,,Amastigote,9.5,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,202,albert_row_202,Marine,,L. major,,Promastigote,,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,203,albert_row_203,Marine,,L. major,,Promastigote,,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,204,albert_row_204,Marine,,L. mexicana,,Amastigote,1.5,https://pubs.acs.org/doi/full/10.1021/cr400552x,2014.0,missing_sequence
+albert,258,albert_row_258,Engineered,"RRRRRRRRRPK-c[(CH2)2CONH(CH2)4] 3,7 [EIQSK]GISNLKNL",L. infantum,,Promastigote,3.5,https://www.sciencedirect.com/science/article/pii/S0223523417302763,2017.0,grupo_b_fusion_placeholder_or_chemical_linker
+albert,259,albert_row_259,Engineered,"RRRRRRRRRPK-c[(CH2)2CONH(CH2)4] 3,7 [EIQSK]GISNLKNL",L. infantum,,Amastigote,2.8,https://www.sciencedirect.com/science/article/pii/S0223523417302763,2017.0,grupo_b_fusion_placeholder_or_chemical_linker
+albert,260,albert_row_260,Engineered,"(RR-Aib)3PK-c[(CH2)2CONH(CH2)4] 3,7 [EIQSK]GISNLKNL",L. infantum,,Promastigote,6.4,https://www.sciencedirect.com/science/article/pii/S0223523417302763,2017.0,grupo_b_fusion_placeholder_or_chemical_linker
+albert,261,albert_row_261,Engineered,"(RR-Aib)3PK-c[(CH2)2CONH(CH2)4] 3,7 [EIQSK]GISNLKNL",L. infantum,,Amastigote,10.4,https://www.sciencedirect.com/science/article/pii/S0223523417302763,2017.0,grupo_b_fusion_placeholder_or_chemical_linker
+uniprot,16,15,Fc-RP1,ALYKKFKKKLLKSLKRLG-[Linker]-[Fc Domain IgG1],L. amazonensis,Fusão recombinante de RP1 com domínio Fc humano,,,https://www.uniprot.org/uniprotkb/P10745/entry,,grupo_b_fusion_placeholder_or_chemical_linker
+uniprot,17,16,Cry3Aa-DS1,[Cry3Aa Endotoxin] + ALWKTMLKKLGTMALHAGKAALGAAADTISQGTQ,"L. donovani, L. amazonensis",Fusão da endotoxina Cry3Aa com Dermaseptina S1,,,https://www.uniprot.org/uniprotkb/P0A433/entry,,grupo_b_fusion_placeholder_or_chemical_linker
+uniprot,19,18,GVL1-TSHa,GVL1-FLSGIVGMLGKLF-NH2,"L. amazonensis, L. mexicana",Temporina-SHa conjugada com motivo guanidina GVL1,,,N/A (Sintético),,grupo_b_dendrimer_or_conjugate
+uniprot,20,19,p-Bt,(KKYRYHLKPF)2K-NH2,L. amazonensis,Dendrímero peptídico sintetizado sobre core de lisina,,,N/A (Sintético),,grupo_b_dendrimer_or_conjugate
+uniprot,21,20,(GVL1)-pBt,GVL1-(KKYRYHLKPF)2K-NH2,L. amazonensis,Dendrímero p-Bt conjugado com 1 unidade GVL1,,,N/A (Sintético),,grupo_b_dendrimer_or_conjugate
+uniprot,22,21,(GVL1)2-p-Bt,(GVL1)2-(KKYRYHLKPF)2K-NH2,L. amazonensis,Dendrímero p-Bt conjugado com 2 unidades GVL1,,,N/A (Sintético),,grupo_b_dendrimer_or_conjugate
+uniprot,36,35,Antiamoebin (AAM),Ac-Aib-Aib-Aib-Ala-Aib-Aib-Gln-Aib-Aib-Aib-Pro-Leu-Aib-Gly-Leu-Aib-Pro-Val-Aib-Aib-Phol,L. infantum,Peptaibol fúngico sintetizado por NRPS (rico em Aib e Phol),,,N/A (Fúngico NRPS),,grupo_b_non_canonical_amino_acid
+uniprot,37,36,Suzukacillin (SZ),Ac-Aib-Ala-Aib-Aib-Aib-Gln-Aib-Aib-Aib-Ala-Aib-Aib-Pro-Leu-Aib-Aib-Glu-Gln-Vol,L. infantum,Peptaibol fúngico sintetizado por NRPS (rico em Aib e Vol),,,N/A (Fúngico NRPS),,grupo_b_non_canonical_amino_acid
